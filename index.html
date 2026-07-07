@@ -525,6 +525,7 @@
     grid-template-columns: 1fr 300px;
     gap: 60px;
     padding: 0 60px 80px;
+    align-items: start;
   }
   .project-desc-ph {
     display: flex; flex-direction: column; gap: 14px;
@@ -1909,6 +1910,8 @@
     wbHtml += '</div>';
     let wbFolder = buildFolder('World Building Parastin', '8 pages', wbHtml, false, '', true);
 
+    let patternFolder = buildFolder('Pattern', '', '', true, 'https://docs.google.com/spreadsheets/d/1IRPuhPjeunTfmX639Z79Mi6cyqRriGGT6O2Qz-EdLps/edit?usp=sharing', false);
+
     let infoLeft = '<div class="project-info-blocks">' +
       '<div class="info-block"><div class="ib-label">Concepteur(s)</div><div class="ib-value">4 Game Design 2 Tech Artist, 2 Game Artists</div></div>' +
       '<div class="info-block"><div class="ib-label">Mon rôle au sein du projet</div><div class="ib-value">Concept : Initiation et itération du concept, Mécaniques clés, WorldBuilding<br>Documentation : GCD, GDD, Narration<br>Coding : Système d\'interaction et d\'inventaire, Système de dialogue, Système d\'ennemis et de boss, Système de QTE, Caméra Secondaire, Intégration des animations</div></div>' +
@@ -1922,6 +1925,7 @@
       gddFolder +
       gcdFolder +
       wbFolder +
+      patternFolder +
       '<div style="height:40px"></div>' +
       '<footer class="footer-dark"><span class="fname">Anthony WU — Game Designer</span><span class="fcopy" style="display:flex;align-items:center;gap:8px">© 2026 — Portfolio <span style="color:var(--accent);font-family:var(--serif);font-size:1.1rem">*</span></span></footer>';
   }
